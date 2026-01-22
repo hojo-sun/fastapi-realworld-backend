@@ -11,6 +11,8 @@ services:
       - "8081:8080"
     volumes:
       - .:/conduit
+    networks:
+      - conduit-network
 
   postgres:
     image: postgres:16
@@ -24,3 +26,10 @@ services:
       interval: 10s
       timeout: 10s
       retries: 5
+    networks:
+      - conduit-network
+
+networks:
+  conduit-network:
+    driver: bridge
+    name: conduit-network

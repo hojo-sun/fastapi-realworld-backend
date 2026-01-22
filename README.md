@@ -121,7 +121,7 @@ APIURL=http://127.0.0.1:8000/api ./postman/run-api-tests.sh
 For running tests for fully Dockerized application:
 
 ```sh
-APIURL=http://127.0.0.1:8080/api ./postman/run-api-tests.sh
+APIURL=http://127.0.0.1:8081/api ./postman/run-api-tests.sh
 ```
 
 Web routes
